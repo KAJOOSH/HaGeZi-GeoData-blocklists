@@ -1,199 +1,199 @@
 {
-  "version": "v20261128.10",
-  "built_at": "2026-11-28T11:57:36Z",
-  "generator_commit": "68755ece86469e7f7f5b183520238ecae87363ea",
+  "version": "v20261129.11",
+  "built_at": "2026-11-29T12:08:06Z",
+  "generator_commit": "cc3679e2e4ccfd9b296573b9f10dbe80f91fdf2b",
   "license": "GPL-3.0-only",
-  "domain_count": 419634,
+  "domain_count": 422913,
   "category": "tif-medium",
   "kind": "domain",
   "policy": "block",
   "asset": "hagezi-tif.dat",
-  "asset_sha256": "9f4f1baecb0412b871732fdc2094e7e4b6d4f1eb558a5ebb4011700d49ae1ee9",
+  "asset_sha256": "c3e4a08c290f3a6a4995e32ef5a2f59388bc1ff9b317eb615182a4daaf429451",
   "source_file": "source-tif-medium.txt",
   "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium-onlydomains.txt",
-  "source_version": "2026.1128.0812.36",
-  "source_sha256": "af1f6eec455b4391248908a2f71fd13f577cdef2d0830faffb086f80aba24383",
-  "entry_count": 419634,
+  "source_version": "2026.1129.0808.11",
+  "source_sha256": "c440306e0403aece3bee7e3b7af1cb50bdac0653445fe837c2bed92d4f62d926",
+  "entry_count": 422913,
   "packages": [
     {
       "category": "tif-medium",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-tif.dat",
-      "asset_sha256": "9f4f1baecb0412b871732fdc2094e7e4b6d4f1eb558a5ebb4011700d49ae1ee9",
+      "asset_sha256": "c3e4a08c290f3a6a4995e32ef5a2f59388bc1ff9b317eb615182a4daaf429451",
       "source_file": "source-tif-medium.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium-onlydomains.txt",
-      "source_version": "2026.1128.0812.36",
-      "source_sha256": "af1f6eec455b4391248908a2f71fd13f577cdef2d0830faffb086f80aba24383",
-      "entry_count": 419634
+      "source_version": "2026.1129.0808.11",
+      "source_sha256": "c440306e0403aece3bee7e3b7af1cb50bdac0653445fe837c2bed92d4f62d926",
+      "entry_count": 422913
     },
     {
       "category": "tif-full",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-tif-full.dat",
-      "asset_sha256": "1e9cddc634fe6f4c527c62ba177ddcd4c0bf20259243945dea2d760b6e0d274a",
+      "asset_sha256": "e8379ea9a034719eb712c0a08cc572cd44e91b145c0d053680d58bc49814ccb9",
       "source_file": "source-tif-full.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt",
-      "source_version": "2026.1128.0805.42",
-      "source_sha256": "adca3b99abb0b49e45541c85f9ec7b08c87472e0b2d752e07ad983bbe32ea50b",
-      "entry_count": 871833
+      "source_version": "2026.1129.0800.42",
+      "source_sha256": "91660fb0d69da561d1c17b26eceb8ec0412a8864e23452c3c74d7e7982ba5594",
+      "entry_count": 876394
     },
     {
       "category": "tif-mini",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-tif-mini.dat",
-      "asset_sha256": "7b15cbcee19f548bffaeda91b30f5354e3f61f1d52190ffcddf37215482f9cea",
+      "asset_sha256": "f878399ea572581cf9e5b207aeb7d678c6428f72671fefb4d57f4691140e2a8a",
       "source_file": "source-tif-mini.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.mini-onlydomains.txt",
-      "source_version": "2026.1128.0816.27",
-      "source_sha256": "0acb851a8927cb6073cd41399aae7feb78e63bf679b751a383887030cea6db72",
-      "entry_count": 171420
+      "source_version": "2026.1129.0811.59",
+      "source_sha256": "f6baf6b5a070605d66f2b536284665f321739d73474a5c2b34a56d3131a4c774",
+      "entry_count": 172181
     },
     {
       "category": "multi-light",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-light.dat",
-      "asset_sha256": "b6d6aa3dfa832727ca013dba84f2154a011e5dd3177ee16c3732da92c9c63c48",
+      "asset_sha256": "f5c64515d1171b19263263a4f920584253570b5455df2337e4a04cc15a631e22",
       "source_file": "source-multi-light.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
-      "source_version": "2026.1128.0832.03",
-      "source_sha256": "282f1394982e1ea2f446feda16b44cdef64abcccec1bb9e322ddf54a9dd48fdd",
-      "entry_count": 82323
+      "source_version": "2026.1129.0830.05",
+      "source_sha256": "cd5c3ce852ec8a325e80d5623552e6a619b1e63ec9cb41f107f57f506ff0b305",
+      "entry_count": 80482
     },
     {
       "category": "multi-normal",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-normal.dat",
-      "asset_sha256": "a22a80874e2ad2879b320db43c73c93f2ba122d5db06b08ab0e8b01333a0b3b2",
+      "asset_sha256": "fe968d7491f46a7f8987fad4cbc5b3a56c5912b3f5605172d2d44095658c1c56",
       "source_file": "source-multi-normal.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/multi-onlydomains.txt",
-      "source_version": "2026.1128.0829.32",
-      "source_sha256": "9bb7948f1a42c5425b2f27de30c6c5328033463e8ab1a32fc04881f9fab1382a",
-      "entry_count": 183034
+      "source_version": "2026.1129.0826.39",
+      "source_sha256": "5fe2bc293e8831b0e46ec944eafbf240809b70ad455c411bb418e5fda7d10332",
+      "entry_count": 179948
     },
     {
       "category": "multi-pro",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-pro.dat",
-      "asset_sha256": "5bb7c330d5347c654d868931bdd6ef4ca682c97d0a6b7e673f7907e1ed739f42",
+      "asset_sha256": "a3b2230518f4374fc62ba5004ecd877c5ddb6245167476a958d0c1c72b47130d",
       "source_file": "source-multi-pro.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt",
-      "source_version": "2026.1128.0832.54",
-      "source_sha256": "800a018b5e1d32729d14e64b23536ae39e76f0f06b52bd1c3b3d9b50d4e964ae",
-      "entry_count": 239290
+      "source_version": "2026.1129.0830.54",
+      "source_sha256": "b7b682b09aff111b48b8c48bcb5c557c8fb05e5c1bbff1f514fd8266276a703e",
+      "entry_count": 238865
     },
     {
       "category": "multi-pro-mini",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-pro-mini.dat",
-      "asset_sha256": "7bae725ffd5e603e386a047a70e521a087cdf8b459089948fca0b4a2691ae538",
+      "asset_sha256": "468b1934dd32debf75c0761adbaa7a65b3990396b7df21bf214b48bb68634c97",
       "source_file": "source-multi-pro-mini.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt",
-      "source_version": "2026.1128.0837.54",
-      "source_sha256": "d85a5f6e38a0a121a323990f25bda3a43774c64a29b623de9835dbe53dceb930",
-      "entry_count": 95778
+      "source_version": "2026.1129.0836.27",
+      "source_sha256": "f2ea1f7ae3e8fe3bd908d48470af0fa0d7bb2b36ec89907f0b5743f64f32c004",
+      "entry_count": 95551
     },
     {
       "category": "multi-pro-plus",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-pro-plus.dat",
-      "asset_sha256": "fa09fba26c71cf9ee0b357c0d246a02dcc281647671b6e9051c533a4ff1b448f",
+      "asset_sha256": "54e054688d2154532337cb62be2ce25b8775a4cd3132a2c08a0f07ee9766abc4",
       "source_file": "source-multi-pro-plus.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt",
-      "source_version": "2026.1128.0838.20",
-      "source_sha256": "7faefcd250c963e1d3bd33d47592578e8a8000b6bc455bb16636dd82832aaece",
-      "entry_count": 254739
+      "source_version": "2026.1129.0837.02",
+      "source_sha256": "f6164a710f8bb48982c6e9908cd94a83c3ca051681e0c74c1be8f3154d82c2ec",
+      "entry_count": 252892
     },
     {
       "category": "multi-pro-plus-mini",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-pro-plus-mini.dat",
-      "asset_sha256": "49644c7a1c2ffe0702ac880144a9200e814c1f4def6a934b0e505286db86c0c3",
+      "asset_sha256": "9aac5f46aa88a2980e5770eb0dcc5ffc4b79de3d9f3b93b102a1d902a64125a5",
       "source_file": "source-multi-pro-plus-mini.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus.mini-onlydomains.txt",
-      "source_version": "2026.1128.0840.57",
-      "source_sha256": "1c13001683f02d2d24928be52cb0e9eb788e7288f8cede7aa602d957ccfed82e",
-      "entry_count": 102882
+      "source_version": "2026.1129.0839.45",
+      "source_sha256": "1f418a19efa1eddf56932ce5b3ff34491fb2f14da2be12e4e6bf31248fb6d677",
+      "entry_count": 101290
     },
     {
       "category": "multi-ultimate",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-ultimate.dat",
-      "asset_sha256": "01a3e018bf3e63f1bf8957351c1d62ca13d300e3b1feb763ececaae0c7c9729b",
+      "asset_sha256": "c59002052e9ff1fda9ca4f4c82974fde72e8bf1072cd8c3d89ea3bf0d4325a82",
       "source_file": "source-multi-ultimate.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate-onlydomains.txt",
-      "source_version": "2026.1128.0841.28",
-      "source_sha256": "4f2cea8c2c84f78022097ab6454f2c4b4e5746ae2940c83017d0a03e98c7ed49",
-      "entry_count": 282351
+      "source_version": "2026.1129.0840.18",
+      "source_sha256": "4ec5fdcb22b10c7feded2c878941196bf5e4a18416601af4bcad353b4b9ce9f7",
+      "entry_count": 280859
     },
     {
       "category": "multi-ultimate-mini",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-multi-ultimate-mini.dat",
-      "asset_sha256": "0210039832cb3db7f706286f8dbbde4a7a80762daf4a645d014302b474adb774",
+      "asset_sha256": "ce635ba71e64015e6ed93fe4e850f1b01bc25fb567ac2f1a48d08c1998d44aa8",
       "source_file": "source-multi-ultimate-mini.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/ultimate.mini-onlydomains.txt",
-      "source_version": "2026.1128.0844.58",
-      "source_sha256": "7271ed038e7a6388782ac38c62480bc0c2452380351f9572a20e1bf4f311e613",
-      "entry_count": 109420
+      "source_version": "2026.1129.0843.41",
+      "source_sha256": "f1c1268c8fac89f1438b7608b0e429b015cc85764f1d2477ccd5418260e9b8ec",
+      "entry_count": 107641
     },
     {
       "category": "fake",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-fake.dat",
-      "asset_sha256": "fd959b2c444a3ceab4bccfae717e08d3a7c5a88b5cee579354ffcdf411ebbe64",
+      "asset_sha256": "f22800ceec802cc85ea866779ff7376d71f6e32a5491bfdcddb8c3bf79a278cb",
       "source_file": "source-fake.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt",
-      "source_version": "2026.1128.0756.48",
-      "source_sha256": "b6f072996ef7ffb986a3d4ea2a9da3f80f829d005994085d71c0ebb84ef5e9ca",
-      "entry_count": 10704
+      "source_version": "2026.1129.0751.37",
+      "source_sha256": "d6c4794106cc4cf737414bbbda4eb4fd0bc265cd0f6613d8b3f17ba739d2a8e8",
+      "entry_count": 10698
     },
     {
       "category": "popupads",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-popupads.dat",
-      "asset_sha256": "4f16d0e6c201f3877b36d10e7baf780eacb973ee996e35b7b65c10a1ec2741f7",
+      "asset_sha256": "5d7bc3204e4c38bd0dd9823e57f740defd631fdeee8f26708ec32ebaa9642282",
       "source_file": "source-popupads.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads-onlydomains.txt",
-      "source_version": "2026.1128.0755.15",
-      "source_sha256": "ffe837b3685f52a63e895c81e54c9202b432f7e551649f4d33b4a44790ad3f27",
-      "entry_count": 71315
+      "source_version": "2026.1129.0749.52",
+      "source_sha256": "cb58cf48f19f7c6017c17618d6a945d84563de59d71523af907c6fb0377be982",
+      "entry_count": 71581
     },
     {
       "category": "dyndns",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-dyndns.dat",
-      "asset_sha256": "1dccb7238b1e22df46ef937f1c30dd848bcfbf37d65dd33bb8387e47738b586b",
+      "asset_sha256": "d62ce729f61c84b80cc3fa3023094cbf9a6e2a342ddc6a9e98d769fb3476f2af",
       "source_file": "source-dyndns.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/dyndns-onlydomains.txt",
-      "source_version": "2026.1128.0855.47",
-      "source_sha256": "aaddfa79923ed01b4d15ff7250c886116afcd1f8af6ac204cadfa7fc9c6b76e5",
-      "entry_count": 1943
+      "source_version": "2026.1129.0855.23",
+      "source_sha256": "1c4ecfe843053c877579a2ef66eb26e68af56bebea0ad131e7928cd0c2b0dfbb",
+      "entry_count": 1941
     },
     {
       "category": "badware-hoster",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-badware-hoster.dat",
-      "asset_sha256": "0addbb08a5c0be28b7b5afa117e4110ba8ccf41f240ed0a1a2333fb39be128ea",
+      "asset_sha256": "1ced59a9c3bf4419450398c462dcb7e7c39a973dabe4acc407c0aa92cab060f5",
       "source_file": "source-badware-hoster.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/hoster-onlydomains.txt",
-      "source_version": "2026.1128.0820.54",
-      "source_sha256": "156a2f95469825ef8e732f0acc4ab7d6950081c982c16e61ef5f0fbf9916a46e",
-      "entry_count": 1393
+      "source_version": "2026.1128.2315.24",
+      "source_sha256": "61d7063c5692ea83db3bba9b9b5da25b53e80ebd873366580e1bea3b11bba5db",
+      "entry_count": 1403
     },
     {
       "category": "spam-tlds",
@@ -203,8 +203,8 @@
       "asset_sha256": "63087d7e5a42e25b5de9332aab429c591f82f6d72e8a3e0c3e126ad222aa3df2",
       "source_file": "source-spam-tlds.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/spam-tlds-onlydomains.txt",
-      "source_version": "2026.1128.0857.19",
-      "source_sha256": "6c8d1209eee9d9ec1401404dfdddac0f80c58e4c243177fe0bf6437f39270c1b",
+      "source_version": "2026.1129.0835.44",
+      "source_sha256": "7fb0f8807c8dbef3bc0b241bfd4fc599d9a7de229e538166733a9f50a5207d80",
       "entry_count": 446
     },
     {
@@ -212,35 +212,35 @@
       "kind": "domain",
       "policy": "allow",
       "asset": "hagezi-spam-tlds-allow.dat",
-      "asset_sha256": "5400ead0406e438843d1504b3b986778ebb907a4c9881cb81b52322c7263648a",
+      "asset_sha256": "f6f72dfcbdad9bb4eecd4d484791e56adfec5e56d6f04e81c5aed97a488cfa8f",
       "source_file": "source-spam-tlds-allow.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/spam-tlds-allow-onlydomains.txt",
-      "source_sha256": "6fc47280d34c0cc330b241440f683de4b4fac8b46c64e75785aa78b038fb482b",
-      "entry_count": 1081
+      "source_sha256": "4fc3a8e3b7bb822db4068fbce5a89a823155a5b27f5b3073c040f376d6afea0d",
+      "entry_count": 1082
     },
     {
       "category": "doh",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-doh.dat",
-      "asset_sha256": "8ce5b376488c3a9ede24c78ca64bb3940690256e932488f400c79689f50a1fdf",
+      "asset_sha256": "867993ef91a713efcaa47925d82b881aefd462e7a883731bac29fa5e2fb4610e",
       "source_file": "source-doh.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt",
-      "source_version": "2026.1128.0856.10",
-      "source_sha256": "b420710319c6717f18af5edfa8dadd2c66b7f167236926680e1d033f592ca161",
-      "entry_count": 3574
+      "source_version": "2026.1128.1551.28",
+      "source_sha256": "1164f3423b19377b2c742bdaf626d6efd929d76ec27c05d2c45eeaeb2d2389d3",
+      "entry_count": 3575
     },
     {
       "category": "doh-vpn-proxy-bypass",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-doh-vpn-proxy-bypass.dat",
-      "asset_sha256": "c58ff895c6586cd75acdbe64f8269156126bf110673b799209fd6318b231494c",
+      "asset_sha256": "34e153569dc27ec6f7cb60ee25ff264f917e991ceaa0fda45dfca452a334ed73",
       "source_file": "source-doh-vpn-proxy-bypass.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt",
-      "source_version": "2026.1128.0856.39",
-      "source_sha256": "4ccbdd6ce433c769d82f1106be339d3abb01153d98a493d2458617183277ea9d",
-      "entry_count": 16640
+      "source_version": "2026.1129.0856.14",
+      "source_sha256": "125034d69638663b63badc4e5fe66d1f50b6c7a5174eaea3398ef740ee04caaa",
+      "entry_count": 16602
     },
     {
       "category": "nosafesearch",
@@ -259,60 +259,60 @@
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-urlshortener.dat",
-      "asset_sha256": "cf1ca282aabff09526465eee232733213ab14e96424be73781a79bd708aecd93",
+      "asset_sha256": "9045257355bccf0d0dde40836a763acfe5fd7bf3f6876b843096a6d8eebbc79b",
       "source_file": "source-urlshortener.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt",
-      "source_version": "2026.1128.0758.55",
-      "source_sha256": "b4def4143b52eaa10889416b2e54fc392251ab0aff39a3e101e1826a0944cfa3",
-      "entry_count": 9715
+      "source_version": "2026.1129.0753.42",
+      "source_sha256": "c449bae99ae061629653f4e55300f70ebb3303a17e2f67853070b40a5176db57",
+      "entry_count": 9723
     },
     {
       "category": "anti-piracy",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-anti-piracy.dat",
-      "asset_sha256": "3108de6383ef236ae9a6dec2eff49852b6a3b393dfd75f757e9679b400a62fe8",
+      "asset_sha256": "73fc84043d1c44956eba771e75550b976668f05cb16d4069f7769b9d6be40a6b",
       "source_file": "source-anti-piracy.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy-onlydomains.txt",
-      "source_version": "2026.1128.0851.24",
-      "source_sha256": "a59d7e8be5c9eab2a7427ffac3b7c3c289d3ac657c64b4a21b439cfff0443991",
-      "entry_count": 66161
+      "source_version": "2026.1129.0850.36",
+      "source_sha256": "e45db736628fa23f24a39cc972e0dcecd75c816adf2f8114504fc4dbb8e773f0",
+      "entry_count": 66293
     },
     {
       "category": "gambling",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-gambling.dat",
-      "asset_sha256": "a4cae2e35f81a24bc40068aac893aef89f628ed73d3816e1f47b36c9cf409cbe",
+      "asset_sha256": "16b90eaaa6e634b978fb42b92bcf8c304227ad5ea39341b42e93f4be2b00d364",
       "source_file": "source-gambling.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt",
-      "source_version": "2026.1128.0848.06",
-      "source_sha256": "6144956394a140a11791e656757c77d9e7adb76881e586647b2b1609ed711066",
-      "entry_count": 723407
+      "source_version": "2026.1129.0846.53",
+      "source_sha256": "5088a345e764b2a8e1aeac7ca4d80332a972df1213611c4cec0a593ce1031449",
+      "entry_count": 727287
     },
     {
       "category": "gambling-medium",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-gambling-medium.dat",
-      "asset_sha256": "370bb0963a48c5e791c33fa6708ff7c0769f29d5d0d553114237d279e4ebbf04",
+      "asset_sha256": "b62c54804a29cf05b8cb7e94ee048e9720dacdcb04812d5b50816df10139cf14",
       "source_file": "source-gambling-medium.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.medium-onlydomains.txt",
-      "source_version": "2026.1128.0850.17",
-      "source_sha256": "3ebf07c3bcacb45b5e3bb258340fddca0230aa567311fdaf9bcdd8430cd0c567",
-      "entry_count": 70829
+      "source_version": "2026.1129.0849.24",
+      "source_sha256": "b84546b7a9fdec82c5bf842b50df5fa1bd1ff70fd5ced8da7ee11caed856b1c0",
+      "entry_count": 110909
     },
     {
       "category": "gambling-mini",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-gambling-mini.dat",
-      "asset_sha256": "582ec2052fb447bb4b8ad71d03baf7442ab422ea66bb6d234c8448d695291751",
+      "asset_sha256": "458447a2c7599f920f9c84e7184703a7b51e036c1308bff193e8773f27b7f679",
       "source_file": "source-gambling-mini.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling.mini-onlydomains.txt",
-      "source_version": "2026.1128.0851.12",
-      "source_sha256": "6d6f83fc443e6498390007052d7ec1bb67e630165d7b637de0cb621e05edc690",
-      "entry_count": 51491
+      "source_version": "2026.1129.0850.20",
+      "source_sha256": "3ca7bf7781e9a6b7a71d6b706402434894fb9c57c369ae0b71683364e35f26d9",
+      "entry_count": 52108
     },
     {
       "category": "social",
@@ -331,36 +331,36 @@
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nsfw.dat",
-      "asset_sha256": "d3296712107ba9759527090083b4f4f02ca4015b5b38827828fb13e28d4defca",
+      "asset_sha256": "9455e885fb987e60cc1618f5efefc85ba4efa7784a699cb7f26bd47e6774be57",
       "source_file": "source-nsfw.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt",
-      "source_version": "2026.1128.0853.19",
-      "source_sha256": "4eab22a21eada361b351fe039ce6c87df4ec1bb8cf0c5590a6c7868df05ee698",
-      "entry_count": 99934
+      "source_version": "2026.1129.0852.33",
+      "source_sha256": "6010610516e9fce9de0fef79d92e944094e3c4e488c54ab40c6ce20462c472ec",
+      "entry_count": 102269
     },
     {
       "category": "referral-block",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-referral-block.dat",
-      "asset_sha256": "d693f046e92160b204184c504645d76d8572dc7b4d81dd11a93270ff797b9a2e",
+      "asset_sha256": "bc52643f7dadb7df17a1688ef43ec5fdacd8eb570579853b8a3700a4488b7b3d",
       "source_file": "source-referral-block.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/blocklist-referral-onlydomains.txt",
-      "source_version": "2026.1128.0746.40",
-      "source_sha256": "71db47e0d485609d6b8966213329c63d26b590d122797ad8d3501cbcd2af626b",
-      "entry_count": 1447
+      "source_version": "2026.1129.0741.42",
+      "source_sha256": "972196d88337aa7b5e36f2cbd8917fb84abd0c1b5dd019e15a8d67053837739b",
+      "entry_count": 1428
     },
     {
       "category": "referral-allow",
       "kind": "domain",
       "policy": "allow",
       "asset": "hagezi-referral-allow.dat",
-      "asset_sha256": "2d771ce4564f09cbd5a62190518b897f17989c64da4e40cb1e483ed8716ef70f",
+      "asset_sha256": "90bb0d4eeac78de4db8383219b35d209c4f6d834f8a8febfe5a045c3578b10b7",
       "source_file": "source-referral-allow.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt",
-      "source_version": "2026.1128.0746.40",
-      "source_sha256": "a920b16c04da87e174e6169ce3a8d61076be3b625a36a89ef834e9e3e5771701",
-      "entry_count": 1447
+      "source_version": "2026.1129.0741.42",
+      "source_sha256": "9202d144ae239061c2f17e9cc5dea201a3324b538dfcf84acb016e5eda00019e",
+      "entry_count": 1428
     },
     {
       "category": "native-amazon",
@@ -403,12 +403,12 @@
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-native-lgwebos.dat",
-      "asset_sha256": "0449899c4dceca32f404d90d859869a0929ba7a387f4ac803776c457c4379bb7",
+      "asset_sha256": "2c06ad143e233d26de2918f1c06927c1c449dfbb2cd8d50ced33b98e7b87df4f",
       "source_file": "source-native-lgwebos.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos-onlydomains.txt",
-      "source_version": "2026.1127.2230.31",
-      "source_sha256": "b7908867f629bc9149e82cdf7d7c260934bd337db880d43bf834a837f78d6186",
-      "entry_count": 461
+      "source_version": "2026.1128.0908.54",
+      "source_sha256": "22e850266ff15c7badbf216061abcb33eb82071b7a48e3e82bd270aa0a2682c6",
+      "entry_count": 462
     },
     {
       "category": "native-oppo-realme",
@@ -511,129 +511,129 @@
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nrd7.dat",
-      "asset_sha256": "0fe15dc756977468820826ce184797627efbd3a038eaa6199169be697326dc7d",
+      "asset_sha256": "b0979fef1f6b9615cb05775ed3e1225feb038095947878bd860da53b818d26ba",
       "source_file": "source-nrd7.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd7.txt",
-      "source_version": "2026.1128.0658.00",
-      "source_sha256": "9164e19fd1ea0745d27fe783599aa637a6308534961225cf7b78aa9bef2b40ea",
-      "entry_count": 2367426
+      "source_version": "2026.1129.0657.02",
+      "source_sha256": "f1dff5070507cc02488b0012cf65663b1b3a8d7b12825eb4e2c71ee85f5f751c",
+      "entry_count": 2325496
     },
     {
       "category": "nrd14-8",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nrd14-8.dat",
-      "asset_sha256": "bd1de3d401f2520a25319c57eee87a211d535bbf1349422c2f81a5a6c0d8313d",
+      "asset_sha256": "eafda0903f81e2d01d634cd16bd614bf7999819d5e73d3ccd226001138062f91",
       "source_file": "source-nrd14-8.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd14-8.txt",
-      "source_version": "2026.1128.0658.59",
-      "source_sha256": "4ad510d502d39ce7bf0568d9daad92a67be7d79e153f0e69ce79ed4e604878c8",
-      "entry_count": 2995597
+      "source_version": "2026.1129.0658.05",
+      "source_sha256": "c458c3999aef144995287fa0052646aa18e7911f4cfc734c0f2b76f96528639a",
+      "entry_count": 3026288
     },
     {
       "category": "nrd21-15",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nrd21-15.dat",
-      "asset_sha256": "fcd4412a4059bef3b26ba259269fe56519d062a09213b03c38e11d448697aa30",
+      "asset_sha256": "e2197a9272d20676f4a7467454dfbb8f998865b36afea4accbe83581193b7fcc",
       "source_file": "source-nrd21-15.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd21-15.txt",
-      "source_version": "2026.1128.0700.43",
-      "source_sha256": "3ccfd4d1da4fbfd9ee4da0527386262217d70fcea62ded41b2e4fdc4f4ffbb0e",
-      "entry_count": 2969394
+      "source_version": "2026.1129.0659.45",
+      "source_sha256": "a88d4184c16ee68b1ee00d45702611cb5f7daf9427a374a6fc80d5576eb6bb55",
+      "entry_count": 2455766
     },
     {
       "category": "nrd28-22",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nrd28-22.dat",
-      "asset_sha256": "5a63957a62288f2399f5aecd652fe38f737453b6a0417a1722f3ad178334c634",
+      "asset_sha256": "8f5ce52868af6f3da1a17f4a62751e94619f207f7f926f5308725dce0bb82a74",
       "source_file": "source-nrd28-22.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd28-22.txt",
-      "source_version": "2026.1128.0703.07",
-      "source_sha256": "367999bc3999f6f294a372f563a5770e2de632784f6f900f654b6f56d97e2897",
-      "entry_count": 2192926
+      "source_version": "2026.1129.0701.52",
+      "source_sha256": "81600717c44113e1ca1ca10df96828792615ee4d481e6bc5c187f04ea005d721",
+      "entry_count": 2739296
     },
     {
       "category": "nrd35-29",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-nrd35-29.dat",
-      "asset_sha256": "73e8527556605be229ea6f48adbaed1dc833d9b989b7d947aec66e80ceb732ec",
+      "asset_sha256": "0c1d4ec9c9ded98608c12f7b3a720348c2851209159da06632b3c3c8980c3f11",
       "source_file": "source-nrd35-29.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/nrd35-29.txt",
-      "source_version": "2026.1128.0705.47",
-      "source_sha256": "c2ffe68858ab5fbb00f970fb9c0b34b09258b6ea061283ac2801fb8a04560075",
-      "entry_count": 2677518
+      "source_version": "2026.1129.0704.37",
+      "source_sha256": "d060c48f043edb0c7dbe6af8aa1d1eb88fb50d1d1f99fa0510c927a5e019781d",
+      "entry_count": 2522404
     },
     {
       "category": "dga7",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-dga7.dat",
-      "asset_sha256": "6213ea21b09c01be166fe155ef829c4fd585a18ee71df0df4b02ca8fb42b6c9c",
+      "asset_sha256": "59d3e788dc76ba467252851a342ec29e6b1b84f396ea7d6c6c614bb28e04f5ce",
       "source_file": "source-dga7.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/dga7.txt",
-      "source_version": "2026.1128.0708.55",
-      "source_sha256": "988fdbbff2a1597636eb71132ba944edd788880af61a2707a628ffe6e767e6ea",
-      "entry_count": 556197
+      "source_version": "2026.1129.0707.48",
+      "source_sha256": "8b96ba377f637d8175bcae4e3a9911acf61a7dab49b49ad0f90b26751b1f62bf",
+      "entry_count": 538839
     },
     {
       "category": "dga14",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-dga14.dat",
-      "asset_sha256": "114058fd9248c4b1f4ccc38e458822518935aa536f38222bbbd057de4c112063",
+      "asset_sha256": "cf901f8d603d440f1b6fc1a74f2982d32b317a208377bb75e51c1755a6124dbd",
       "source_file": "source-dga14.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/dga14.txt",
-      "source_version": "2026.1128.0709.28",
-      "source_sha256": "8eb76d6878c7320bf220ce4a8af2cdb80e708eca97c370dab0f88e81d773a754",
-      "entry_count": 1165664
+      "source_version": "2026.1129.0708.18",
+      "source_sha256": "e3eed9988d9584c553686d11e9e91cbd4470f7c8c2d2bdbde74c683fc2e84855",
+      "entry_count": 1154102
     },
     {
       "category": "dga30",
       "kind": "domain",
       "policy": "block",
       "asset": "hagezi-dga30.dat",
-      "asset_sha256": "c2557557ab1f5ed92a986c08b7ff15ff7df7e57da5d7c6f4d7335bd4c52d42cb",
+      "asset_sha256": "366e97be69840da70a1d74de5bf369681e39f9e35429707be3585f66d6229a31",
       "source_file": "source-dga30.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/nrd/main/domains/dga30.txt",
-      "source_version": "2026.1128.0710.07",
-      "source_sha256": "28b56c84715e956a06e2dca80127a7c827366dbf7849a1dffd845128714fb0dd",
-      "entry_count": 2542256
+      "source_version": "2026.1129.0708.58",
+      "source_sha256": "234b991b73bb3ebaee36ab215cccca3c426af81d635b18b44948167fdc8ff011",
+      "entry_count": 2512127
     },
     {
       "category": "tif-ipv4",
       "kind": "ip",
       "policy": "block",
       "asset": "hagezi-tif-ipv4.dat",
-      "asset_sha256": "b29aa1cd1b222eab6ffaf3eab5de4b76cb70edde03a6749281c5f786debfdd97",
+      "asset_sha256": "87c932bfdce0646462948e07a713b04e091a623d116e661744d44f6516e92df4",
       "source_file": "source-tif-ipv4.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/tif.txt",
-      "source_sha256": "1ecc35a19809805a456aa6c34a0ab6765df0a29f637278c8124de90a405caee0",
-      "entry_count": 35627
+      "source_sha256": "5ad37635199a98545e3017e301af95bffdb02b777cfd30a34d83ecc274f000bc",
+      "entry_count": 35244
     },
     {
       "category": "doh-ipv4",
       "kind": "ip",
       "policy": "block",
       "asset": "hagezi-doh-ipv4.dat",
-      "asset_sha256": "ed45ba61fcbdc26e895711d968d984958f54a60c178ddf1ee03c2bad7c7d1c7f",
+      "asset_sha256": "e042f7ed3aff0ee4d412dd573dab035be4fa051a03dbccce95ae32f97aeab338",
       "source_file": "source-doh-ipv4.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/doh.txt",
-      "source_sha256": "5414e3fe9a4f934d9a283b4ead47961324cf1ae2439f20cbd3f4f083e09089fb",
-      "entry_count": 1479
+      "source_sha256": "ffb5f8acd4f8e7f652931d1012b41b336900d1967fa9864173934bf9c3ed8a63",
+      "entry_count": 1478
     },
     {
       "category": "nameserver-ip",
       "kind": "ip",
       "policy": "block",
       "asset": "hagezi-nameserver-ip.dat",
-      "asset_sha256": "c6c82ed59585c93d195db424a123103a938f93ec5cae248cbd3bd4d29706d7f6",
+      "asset_sha256": "6d7e2343c12225bb6f94a1514d318029425044b8c95d972050bc5064b34ca4d3",
       "source_file": "source-nameserver-ip.txt",
       "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/nameserver.txt",
-      "source_sha256": "b4a9c3ff3de8d18f673396ecc8b0fd90edc994af9a0f67cae7c95cbd1d985fe6",
-      "entry_count": 63311
+      "source_sha256": "bf002fc9f734fb8f0ee9d2ed49a10015f6ce4757995a597763c19cbf578f93fc",
+      "entry_count": 63314
     }
   ]
 }
