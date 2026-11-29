@@ -86,9 +86,9 @@ class Report:
         }
         directory.joinpath("report.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
         lines = [
-            "# Xray integration results",
+            "# Routing integration results",
             "",
-            f"Xray: `{result['xray_version'] or 'unavailable'}`",
+            f"Routing core: `{result['xray_version'] or 'unavailable'}`",
             f"GeoData: `{self.geodata or 'unavailable'}`",
             f"Packages: **{self.packages}**",
             f"Cases: **{passed} passed, {failed} failed**",
@@ -214,15 +214,15 @@ def run(args, report):
         [str(report.core.executable), "version"], capture_output=True, text=True, timeout=15, check=True,
     ).stdout.splitlines()[0]
     if version.split()[1] != report.core.version.removeprefix("v"):
-        raise ValueError(f"Unexpected Xray executable version: {version}")
-    report.record("Official Xray binary", True, version)
+        raise ValueError(f"Unexpected routing core version: {version}")
+    report.record("Official routing core", True, version)
 
     report.geodata, packages = load_bundle(args.assets_dir)
     report.manifest_sha256 = sha256(args.assets_dir / "manifest.json")
     report.packages = len(packages)
     report.record("Release files and original sources", True, f"SHA-256 and entry counts verified for {len(packages)} packages")
 
-    with tempfile.TemporaryDirectory(prefix="xray-", dir=args.report_dir) as tmp:
+    with tempfile.TemporaryDirectory(prefix="routing-", dir=args.report_dir) as tmp:
         work = Path(tmp).resolve()
         fixtures = work / "fixtures"
         fixtures.mkdir()
@@ -232,9 +232,9 @@ def run(args, report):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Exercise the release with real loopback Xray client/server traffic")
+    parser = argparse.ArgumentParser(description="Test the release with local traffic between a routing client and server")
     parser.add_argument("--assets-dir", type=Path, default=Path("dist"), help="generated release bundle")
-    parser.add_argument("--runtime-dir", type=Path, default=TEST_DIR / ".runtime", help="verified Xray runtime cache")
+    parser.add_argument("--runtime-dir", type=Path, default=TEST_DIR / ".runtime", help="verified routing core cache")
     parser.add_argument("--report-dir", type=Path, default=TEST_DIR / ".results", help="Markdown and JSON report directory")
     args = parser.parse_args()
     args.assets_dir = args.assets_dir.resolve()

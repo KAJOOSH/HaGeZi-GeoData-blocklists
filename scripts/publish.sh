@@ -9,7 +9,7 @@ ref="refs/heads/$branch"
 publish_dir=$(mktemp -d)
 trap 'git worktree remove --force "$publish_dir" >/dev/null 2>&1 || rmdir "$publish_dir"' EXIT
 
-report_file=${2:?Pass the successful Xray integration report}
+report_file=${2:?Pass the successful routing integration report}
 manifest_digest=$(sha256sum "$artifact_dir/manifest.json" | cut -d ' ' -f 1)
 if ! jq -e --arg digest "$manifest_digest" --slurpfile candidate "$artifact_dir/manifest.json" '
     .failed == 0 and .passed > 0
@@ -18,10 +18,10 @@ if ! jq -e --arg digest "$manifest_digest" --slurpfile candidate "$artifact_dir/
     and .package_count == ($candidate[0].packages | length)
     and (.xray_version | type == "string")
 ' "$report_file" >/dev/null; then
-    echo 'A passing Xray integration report for this exact candidate is required.' >&2
+    echo 'A passing routing integration report for this exact candidate is required.' >&2
     exit 1
 fi
-xray_version=$(jq -er '.xray_version' "$report_file")
+core_version=$(jq -er '.xray_version' "$report_file")
 
 (cd "$artifact_dir" && sha256sum --check checksums.sha256)
 python3 -B scripts/bundle.py "$artifact_dir" "$artifact_dir"
@@ -112,8 +112,8 @@ else
     readme_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$generator_commit/README.md"
     persian_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$generator_commit/README.fa.md"
     test_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-    notes=$(printf 'Built on `%s` (UTC). Validated with Xray-core `%s`.\n\n[Usage and package list](%s) · [Persian guide](%s) · [Integration results](%s)\n' \
-        "$built_at" "$xray_version" "$readme_url" "$persian_url" "$test_url")
+    notes=$(printf 'Built on `%s` (UTC). Passed routing tests with core version `%s`.\n\n[Usage and package list](%s) · [Persian guide](%s) · [Integration results](%s)\n' \
+        "$built_at" "$core_version" "$readme_url" "$persian_url" "$test_url")
     gh release create "$version" "${assets[@]}" --repo "$GITHUB_REPOSITORY" \
         --target "$generator_commit" --latest --title "HaGeZi GeoSite and GeoIP $version" --notes "$notes"
 fi

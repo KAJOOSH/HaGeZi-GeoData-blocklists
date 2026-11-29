@@ -39,7 +39,7 @@ class Package:
 
 
 def fetch(url):
-    return urlopen(Request(url, headers={"User-Agent": "hagezi-xray-integration"}), timeout=90)
+    return urlopen(Request(url, headers={"User-Agent": "hagezi-routing-integration"}), timeout=90)
 
 
 def sha256(path):
@@ -52,13 +52,13 @@ def install_latest(runtime):
         tag_url = urlparse(redirect.geturl())
     match = re.fullmatch(r"/XTLS/Xray-core/releases/tag/(v[0-9.]+)", tag_url.path)
     if tag_url.hostname != "github.com" or not match:
-        raise ValueError(f"Unexpected Xray release location: {tag_url.geturl()}")
+        raise ValueError(f"Unexpected routing core release location: {tag_url.geturl()}")
     version = match[1]
     system = platform.system().lower()
     machine = platform.machine().lower()
     arch = {"amd64": "64", "x86_64": "64", "arm64": "arm64-v8a", "aarch64": "arm64-v8a"}.get(machine)
     if system not in {"windows", "linux"} or not arch:
-        raise ValueError(f"No configured Xray release asset for {system}/{machine}")
+        raise ValueError(f"No configured routing core release asset for {system}/{machine}")
     asset = f"Xray-{system}-{arch}.zip"
     url = f"{RELEASES}/download/{version}/{asset}"
     with fetch(f"{url}.dgst") as file:
@@ -128,7 +128,7 @@ def load_bundle(directory):
         raise ValueError("No packages or duplicate package files in manifest")
     categories = {package["category"] for package in data}
     if len(categories) != len(data) or any(not re.fullmatch(r"[a-z0-9-]+", tag) for tag in categories):
-        raise ValueError("Invalid or duplicate Xray categories in manifest")
+        raise ValueError("Invalid or duplicate GeoData categories in manifest")
     if any(not re.fullmatch(r"hagezi-[a-z0-9-]+\.dat", name) for name in names):
         raise ValueError("Unexpected GeoData asset name in manifest")
 

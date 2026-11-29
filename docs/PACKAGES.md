@@ -1,4 +1,4 @@
-# Xray packages
+# GeoData packages
 
 Package downloads and rules are in the [main README](../README.md#packages).
 

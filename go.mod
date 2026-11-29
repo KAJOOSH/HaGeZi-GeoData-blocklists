@@ -1,4 +1,4 @@
-module hagezi-xray-geosite
+module hagezi-geosite
 
 go 1.26.10
 

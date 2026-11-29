@@ -19,8 +19,8 @@ import (
 	"strings"
 	"time"
 
-	"hagezi-xray-geosite/internal/feed"
-	"hagezi-xray-geosite/internal/geosite"
+	"hagezi-geosite/internal/feed"
+	"hagezi-geosite/internal/geosite"
 )
 
 const sourceArchive = "sources.zip"
@@ -151,7 +151,7 @@ func build(ctx context.Context, outputDir string) error {
 	if err := writeFile(outputDir, "manifest.json", append(metadata, '\n')); err != nil {
 		return err
 	}
-	fmt.Printf("Prepared %s with %d separate Xray packages\n", info.Version, len(info.Packages))
+	fmt.Printf("Prepared %s with %d GeoData packages\n", info.Version, len(info.Packages))
 	return nil
 }
 

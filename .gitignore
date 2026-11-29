@@ -1,5 +1,5 @@
 /dist/
 /test-results/
-/tests/xray-core/.runtime/
-/tests/xray-core/.results/
-/tests/xray-core/__pycache__/
+/tests/*/.runtime/
+/tests/*/.results/
+/tests/*/__pycache__/

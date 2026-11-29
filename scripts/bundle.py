@@ -22,12 +22,12 @@ def asset_checksums(manifest):
     for package in packages:
         name, digest = package["asset"], package["asset_sha256"]
         if not ASSET_NAME.fullmatch(name) or name in assets:
-            raise ValueError(f"Invalid or duplicate Xray asset: {name}")
+            raise ValueError(f"Invalid or duplicate GeoData asset: {name}")
         if not re.fullmatch(r"[a-f0-9]{64}", digest):
             raise ValueError(f"Invalid SHA-256 for {name}")
         assets[name] = digest
     if not assets:
-        raise ValueError("The manifest contains no Xray assets")
+        raise ValueError("The manifest contains no GeoData assets")
     return assets
 
 
@@ -66,11 +66,11 @@ def bundle(assets_dir, manifest, output_dir):
         path.replace(output_dir / path.name)
         sidecar.replace(output_dir / sidecar.name)
 
-    print(f"Packaged {len(checksums)} verified Xray assets in {ARCHIVE_NAME} ({size:,} bytes)")
+    print(f"Packaged {len(checksums)} verified GeoData assets in {ARCHIVE_NAME} ({size:,} bytes)")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Bundle an existing Xray release candidate")
+    parser = argparse.ArgumentParser(description="Bundle an existing GeoData release candidate")
     parser.add_argument("assets_dir", type=Path)
     parser.add_argument("output_dir", type=Path)
     parser.add_argument("--manifest", type=Path)

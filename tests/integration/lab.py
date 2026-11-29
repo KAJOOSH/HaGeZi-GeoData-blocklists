@@ -176,13 +176,13 @@ class Lab:
         deadline = time.monotonic() + 60
         while time.monotonic() < deadline:
             if process.poll() is not None:
-                raise RuntimeError(f"Xray stopped before opening loopback port {port} with exit {process.returncode}")
+                raise RuntimeError(f"The routing core stopped before opening loopback port {port} with exit {process.returncode}")
             try:
                 with socket.create_connection((LOOPBACK, port), timeout=0.25):
                     return
             except OSError:
                 time.sleep(0.05)
-        raise TimeoutError(f"Xray did not open loopback port {port}")
+        raise TimeoutError(f"The routing core did not open loopback port {port}")
 
     def traffic(self, name, probes, *, rules=None, assets=None, sniff=False, strategy="AsIs", dns=None):
         config = copy.deepcopy(self.server)
@@ -220,5 +220,5 @@ class Lab:
             text=True, encoding="utf-8", errors="replace", timeout=60, check=False,
         )
         if result.returncode == 0 or marker.casefold() not in result.stdout.casefold():
-            raise ValueError(f"Expected Xray to reject {marker!r}, exit {result.returncode}\n{result.stdout[-1600:]}")
-        return f"Rejected by Xray (exit {result.returncode}): {result.stdout.strip().splitlines()[-1]}"
+            raise ValueError(f"Expected the routing core to reject {marker!r}, exit {result.returncode}\n{result.stdout[-1600:]}")
+        return f"Rejected by the routing core (exit {result.returncode}): {result.stdout.strip().splitlines()[-1]}"

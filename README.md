@@ -1,6 +1,6 @@
-# HaGeZi blocklists for Xray
+# HaGeZi GeoData blocklists
 
-Choose what to block and copy the matching rule. [فارسی](README.fa.md)
+Choose a domain or IP list and copy its routing rule. [فارسی](README.fa.md)
 
 ## Choose a package
 
@@ -14,12 +14,12 @@ Choose what to block and copy the matching rule. [فارسی](README.fa.md)
 | **DynDNS, Badware Hoster, high-risk domain endings** | Infrastructure frequently abused for scams or malware | Use selectively. Broad rules can block legitimate sites on the same host or domain ending. |
 | **Multi, device trackers, pop-ups, referrals** | Ads and tracking, plus some threat coverage in Multi | Use for privacy and ad filtering. Pick one Multi edition. |
 | **NRD and DGA** | Newly registered domains. DGA is the narrower list. | Use for stricter filtering if you can allowlist legitimate new sites. Choose NRD or DGA. |
-| **DNS, VPN and content lists** | DNS services, proxies and selected site categories | Use when you have a specific filtering policy. |
+| **DNS, tunneling and content lists** | DNS services, tunnels, proxies and selected site categories | Use when you have a specific filtering policy. |
 
 ## Use a package
 
-1. Download a file below and put it next to `geosite.dat` in Xray’s assets folder. To get all Xray files together, [download the archive](https://github.com/KAJOOSH/hagezi-xray-geosite/releases/latest/download/xray-assets.tar.gz) and extract its `.dat` files into that folder.
-2. Add its rule to `routing.rules` before any catch-all rule. Separate entries with commas, save and reload Xray.
+1. Download a file below and put it next to `geosite.dat` in your routing engine’s data folder. To get all packages together, [download the archive](https://github.com/KAJOOSH/hagezi-xray-geosite/releases/latest/download/xray-assets.tar.gz) and extract its `.dat` files into that folder.
+2. Add its rule to `routing.rules` before any catch-all rule. Separate entries with commas, save and reload the configuration.
 
 Use your blocking tag in place of `BLOCK`. If you need one, append `{"tag":"BLOCK","protocol":"blackhole"}` to `outbounds`.
 
@@ -257,7 +257,7 @@ The DoH and name server lists may block DNS services you use.
 {"type": "field", "ip": ["ext:hagezi-doh-ipv4.dat:doh-ipv4"], "outboundTag": "BLOCK"}
 ```
 
-**Encrypted DNS, VPN, Tor and proxy domains** · [Download](https://github.com/KAJOOSH/hagezi-xray-geosite/releases/latest/download/hagezi-doh-vpn-proxy-bypass.dat)
+**Domains for encrypted DNS, tunneling services, Tor and proxies** · [Download](https://github.com/KAJOOSH/hagezi-xray-geosite/releases/latest/download/hagezi-doh-vpn-proxy-bypass.dat)
 
 ```json
 {"type": "field", "domain": ["ext:hagezi-doh-vpn-proxy-bypass.dat:doh-vpn-proxy-bypass"], "outboundTag": "BLOCK"}
@@ -375,6 +375,6 @@ These lists are large and can include legitimate new sites. Combine NRD ranges i
 
 </details>
 
-Domain lists work when Xray can see the destination name. DNS rebinding protection is handled by the DNS resolver.
+Domain lists apply when the routing engine knows the destination hostname. DNS rebinding protection is handled by the DNS resolver.
 
 Lists by [HaGeZi](https://github.com/hagezi/dns-blocklists) · [GPL-3.0](LICENSE)
